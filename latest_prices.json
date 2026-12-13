@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T01:03:01.715Z",
-  "total": 1,
+  "updatedAt": "2026-12-13T01:13:34.725Z",
+  "total": 2,
   "items": [
     {
       "tienda": "La Sirena",
@@ -8,6 +8,13 @@
       "precio": 39,
       "barcode": "",
       "fecha": "12/12/2026 18:31:09"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Limón Persa Lb",
+      "precio": 60,
+      "barcode": "",
+      "fecha": "12/12/2026 21:02:27"
     }
   ]
 }
