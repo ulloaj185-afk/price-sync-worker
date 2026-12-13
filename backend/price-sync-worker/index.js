@@ -22,10 +22,21 @@ const path = require('node:path');
 // ---------------------------------------------------------------------------
 // Configuración
 // ---------------------------------------------------------------------------
-const GOOGLE_SHEET_CSV_URL = (process.env.GOOGLE_SHEET_CSV_URL || '').trim();
+const GOOGLE_SHEET_CSV_URL = (
+  process.env.GOOGLE_SHEET_CSV_URL ||
+  process.env.INSTAGRAM_CSV_URL ||
+  ''
+).trim();
+
+const isInsideBackendWorkerDir =
+  path.basename(__dirname) === 'price-sync-worker' &&
+  path.basename(path.dirname(__dirname)) === 'backend';
+
 const OUTPUT_JSON_PATH = process.env.OUTPUT_JSON_PATH
   ? path.resolve(process.env.OUTPUT_JSON_PATH)
-  : path.resolve(__dirname, 'latest_prices.json');
+  : isInsideBackendWorkerDir
+    ? path.resolve(__dirname, '../../latest_prices.json')
+    : path.resolve(__dirname, 'latest_prices.json');
 
 const MAX_PRICE_VARIATION_RATIO = 0.50; // ±50%
 
