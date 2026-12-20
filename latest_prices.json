@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:30:21.535Z",
+  "updatedAt": "2026-12-20T16:45:24.384Z",
   "total": 191,
   "sources": {
     "web": 193,
@@ -13,7 +13,7 @@
       "barcode": "7509552991833",
       "marca": "VOGUE",
       "url": "https://www.sirena.do/vogue-polvo-de-arroz-almendra-new-2190517/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -23,7 +23,7 @@
       "barcode": "2100003063755",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-arroz-selecto-5lb-2010029/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -33,27 +33,27 @@
       "barcode": "41331051064",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-harina-de-arroz-24oz-2077324/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Arroz Premium Campos 10 Libras",
-      "precio": 460,
-      "barcode": "7466555500137",
+      "producto": "Arroz Campos Premium 5 Lb",
+      "precio": 245,
+      "barcode": "7466555500151",
       "marca": "CAMPOS",
-      "url": "https://www.sirena.do/campos-arroz-premium-10-lb-1676074/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "url": "https://www.sirena.do/campos-arroz-premium-5-lb-1676073/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Arroz Goya Integral 2 Lb.",
-      "precio": 165,
-      "barcode": "41331026123",
-      "marca": "GOYA",
-      "url": "https://www.sirena.do/goya-arroz-integral-2-lb-1697573/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "producto": "Arroz Wala Premium 10 Lb",
+      "precio": 359,
+      "barcode": "2100003227041",
+      "marca": "WALA",
+      "url": "https://www.sirena.do/wala-arroz-premium-10-lb-2090757/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -63,7 +63,7 @@
       "barcode": "7463271700261",
       "marca": "JOMISARDYS",
       "url": "https://www.sirena.do/jomisardy-dulce-raspadura-leche-1322131/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -73,7 +73,7 @@
       "barcode": "2100000660766",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-leche-1025639/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -83,7 +83,7 @@
       "barcode": "7599345000248",
       "marca": "CUTEBABIES",
       "url": "https://www.sirena.do/cutesbabies-extractor-leche-elec-1un-2000472/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -93,7 +93,7 @@
       "barcode": "10261",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-de-leche-1016564/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -103,7 +103,7 @@
       "barcode": "2100002940064",
       "marca": "ZJ",
       "url": "https://www.sirena.do/zj-espumador-de-leche-f-020-1936547/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -113,7 +113,7 @@
       "barcode": "11000003809",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-huevos-grandes-30-1-a-1955531/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -123,7 +123,7 @@
       "barcode": "7468707680292",
       "marca": "ENDY",
       "url": "https://www.sirena.do/endy-huevos-marron-30-1-1026146/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -133,27 +133,27 @@
       "barcode": "2100002689512",
       "marca": "WF",
       "url": "https://www.sirena.do/wf-lonjeador-de-huevos-hf-458020e-1781742/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Huevos De Pastoreo 12/1 Free Farm",
-      "precio": 170,
-      "barcode": "8944513654607",
-      "marca": "FREE FARM",
-      "url": "https://www.sirena.do/free-farm-huevos-de-pastoreo-12-1-2105141/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "producto": "Huevos Endy Frescos Cartón 12/1",
+      "precio": 129,
+      "barcode": "7468707680636",
+      "marca": "ENDY",
+      "url": "https://www.sirena.do/endy-huevos-frescos-12-1-carton-1255569/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Huevos Don Papito Grandes 6 Uds",
-      "precio": 70,
-      "barcode": "7462104206109",
+      "producto": "Huevos Don Papito Grandes 12 Uds.",
+      "precio": 125,
+      "barcode": "7462104206079",
       "marca": "DON PAPITO",
-      "url": "https://www.sirena.do/don-papito-huevo-6-1-1390532/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "url": "https://www.sirena.do/don-papito-huevo-grande-12-1-1322019/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -163,7 +163,7 @@
       "barcode": "7461755108268",
       "marca": "CAPILO",
       "url": "https://www.sirena.do/capilo-aceite-de-lavanda-4oz-1976380/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -173,7 +173,7 @@
       "barcode": "4897110030548",
       "marca": "KARSEELL",
       "url": "https://www.sirena.do/karseell-essence-oil-50ml-2093000/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -183,7 +183,7 @@
       "barcode": "27000690611",
       "marca": "WESSON",
       "url": "https://www.sirena.do/wesson-canola-oil-1-gl-1002447/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -193,7 +193,7 @@
       "barcode": "7461011100920",
       "marca": "LUBRISTAR",
       "url": "https://www.sirena.do/lubristar-aceite-penetrante-450ml-1573739/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -203,7 +203,7 @@
       "barcode": "7465464556211",
       "marca": "CHICHI",
       "url": "https://www.sirena.do/chichi-aceite-4-oz-1197217/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -213,7 +213,7 @@
       "barcode": "9189",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-sandwich-ens-de-pollo-1016388/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -223,7 +223,7 @@
       "barcode": "11831",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-bagel-ens-de-pollo-1704213/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -233,7 +233,7 @@
       "barcode": "11634",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-pollo-rostizado-un-1653984/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -243,7 +243,7 @@
       "barcode": "5114",
       "marca": "CIBAO",
       "url": "https://www.sirena.do/cibao-pollo-fresco-empacado-lb-1006007/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -253,7 +253,7 @@
       "barcode": "4120",
       "marca": "CIBAO",
       "url": "https://www.sirena.do/cibao-pollo-fresco-picado-lb-1429991/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -263,7 +263,7 @@
       "barcode": "72250049191",
       "marca": "NATURES OWN",
       "url": "https://www.sirena.do/natures-own-pan-mantequilla-20-oz-1462871/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -273,7 +273,7 @@
       "barcode": "10327",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-monaguillo-1648206/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -283,7 +283,7 @@
       "barcode": "7465073110149",
       "marca": "BOLIN",
       "url": "https://www.sirena.do/bolin-pan-bufette-24-1-1024248/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -293,7 +293,7 @@
       "barcode": "2100002407031",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-molde-de-mantequilla-1664105/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -303,7 +303,7 @@
       "barcode": "10033",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-hogaza-campesino-1171227/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -313,7 +313,7 @@
       "barcode": "7465475837439",
       "marca": "EQUAL",
       "url": "https://www.sirena.do/equal-azucar-115-sobres-1016616/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -323,7 +323,7 @@
       "barcode": "2100003039798",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-azucar-crema-2-lb-1993483/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -333,7 +333,7 @@
       "barcode": "2100003172754",
       "marca": "ZERCA",
       "url": "https://www.sirena.do/zerca-cereal-sin-azucar-1kg-2069132/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -343,7 +343,7 @@
       "barcode": "7463504213568",
       "marca": "LEVAPAN",
       "url": "https://www.sirena.do/levapan-azucar-pulverizada-16-oz-1023774/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -353,7 +353,7 @@
       "barcode": "2100003039811",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-azucar-crema-5-lb-1993515/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -364,7 +364,7 @@
       "barcode": "7465722431267",
       "marca": "MONTE REAL",
       "url": "https://www.sirena.do/monte-real-cafe-200-gr-1399262/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -375,7 +375,7 @@
       "barcode": "7462238197458",
       "marca": "EL CIBAO",
       "url": "https://www.sirena.do/el-cibao-cafe-molido-400-g-2090680/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -385,7 +385,7 @@
       "barcode": "7465603147485",
       "marca": "KORA",
       "url": "https://www.sirena.do/kora-cafe-molido-16-oz-2010976/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -395,7 +395,7 @@
       "barcode": "748325002070",
       "marca": "SANTO DOMINGO",
       "url": "https://www.sirena.do/santo-domingo-cafe-caraco-molid-1-lib-1724650/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -405,7 +405,7 @@
       "barcode": "651519539064",
       "marca": "VOORPRET",
       "url": "https://www.sirena.do/voorpret-coffee-do-safari-8oz-2136939/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -416,7 +416,7 @@
       "barcode": "413311246690",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-habichuelas-negras-15-5-oz-1004490/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -426,7 +426,7 @@
       "barcode": "41331124164",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-habichuelas-romanas-15-5-oz-1040955/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -436,7 +436,7 @@
       "barcode": "7465735600162",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-roja-larga-800gr-1024630/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -446,7 +446,7 @@
       "barcode": "7465735600391",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-negra-400-g-1481839/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -456,7 +456,7 @@
       "barcode": "7465735601022",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-blanca-800-g-1024632/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -466,7 +466,7 @@
       "barcode": "7468339190633",
       "marca": "PRINCESA",
       "url": "https://www.sirena.do/princesa-tirabuzon-350gr-1892564/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -476,7 +476,7 @@
       "barcode": "7464088411098",
       "marca": "RODRIGUEZ",
       "url": "https://www.sirena.do/rodriguez-dulce-ajonjoli-pasta-1023923/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -486,7 +486,7 @@
       "barcode": "7072010000120",
       "marca": "VICTORINA",
       "url": "https://www.sirena.do/victorina-pasta-tomate-900-gr-1018923/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -496,17 +496,17 @@
       "barcode": "7464088411104",
       "marca": "RODRIGUEZ",
       "url": "https://www.sirena.do/rodriguez-dulce-mani-pasta-1023924/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Pasta De Tomate Linda 900 Gr",
-      "precio": 220,
-      "barcode": "7516850000204",
+      "producto": "Pasta Tomate Linda 455 G",
+      "precio": 115,
+      "barcode": "7516851000036",
       "marca": "LINDA",
-      "url": "https://www.sirena.do/linda-pasta-tomate-900-gr-1027580/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "url": "https://www.sirena.do/linda-pasta-tomate-455-g-1027602/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -516,7 +516,17 @@
       "barcode": "7501199416137",
       "marca": "MAS",
       "url": "https://www.sirena.do/mas-detergente-liq-bebe-1-83l-2039730/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Detergente Liquido Color Mas 4.65L",
+      "precio": 989,
+      "barcode": "7501199413242",
+      "marca": "MAS",
+      "url": "https://www.sirena.do/mas-detergente-liq-color-4-65l-2039733/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -527,7 +537,7 @@
       "barcode": "7462381339637",
       "marca": "BRILLANTE",
       "url": "https://www.sirena.do/brillante-detergente-1000-gr-1188225/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -538,7 +548,7 @@
       "barcode": "7462381349117",
       "marca": "BRILLANTE",
       "url": "https://www.sirena.do/brillante-detergente-2000-grs-1389074/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -549,27 +559,7 @@
       "barcode": "7401001696231",
       "marca": "OMO",
       "url": "https://www.sirena.do/omo-detergente-multiactivo-900gr-1067761/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Detergente Liquido Color Mas 4.65L",
-      "precio": 989,
-      "barcode": "7501199413242",
-      "marca": "MAS",
-      "url": "https://www.sirena.do/mas-detergente-liq-color-4-65l-2039733/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Papel Higiénico Wala Doble Rollo",
-      "precio": 225,
-      "barcode": "2100003433022",
-      "marca": "WALA",
-      "url": "https://www.sirena.do/wala-papel-de-bano-doble-rollo-2172463/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -579,7 +569,7 @@
       "barcode": "2100002978456",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-higienico-12-un-1955570/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -589,17 +579,7 @@
       "barcode": "2100002978463",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-higienico-24-un-1955571/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Papel Higienico Zerca 4 Rollos",
-      "precio": 72,
-      "barcode": "2100002989018",
-      "marca": "ZERCA",
-      "url": "https://www.sirena.do/zerca-papel-higienico-4-rollos-1961637/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -609,7 +589,28 @@
       "barcode": "7462381337923",
       "marca": "DOMINO",
       "url": "https://www.sirena.do/domino-papel-higienico-grande-10-2r-2138622/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Papel Higienico 4/1 Wala",
+      "precio": 85,
+      "barcode": "2100002978470",
+      "marca": "WALA",
+      "url": "https://www.sirena.do/wala-papel-higienico-4-1-1955572/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Papel Higienico Humedo Familia 50Un",
+      "precio": 160,
+      "precioOferta": 135,
+      "barcode": "7702026190651",
+      "marca": "FAMILIA",
+      "url": "https://www.sirena.do/familia-papel-higienico-humedo-50un-2050904/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -619,7 +620,7 @@
       "barcode": "7468015670084",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-arcilla-1127608/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -629,7 +630,7 @@
       "barcode": "2100000593095",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-pepino-1025640/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -639,7 +640,7 @@
       "barcode": "7468015670114",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-castilla-1025643/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -650,7 +651,7 @@
       "barcode": "7891150044616",
       "marca": "DOVE",
       "url": "https://www.sirena.do/dove-jabon-blanco-6pack-1986590/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -660,7 +661,7 @@
       "barcode": "2100003396174",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-c-v-ph-s2602-s-bco-2161021/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -670,7 +671,7 @@
       "barcode": "2100003396198",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-c-v-ph-s2602-m-bco-2161023/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -680,7 +681,7 @@
       "barcode": "2100003395894",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-ph-s2601-s-bco-2160913/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -691,7 +692,7 @@
       "barcode": "2100002454028",
       "marca": "SIN MARCA",
       "url": "https://www.sirena.do/set-tenis-aj1060rk-1680576/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -702,7 +703,7 @@
       "barcode": "2100002232596",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-abanico-pedestal-us-16034-1600382/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -712,7 +713,7 @@
       "barcode": "4713621935847",
       "marca": "AGILER",
       "url": "https://www.sirena.do/agiler-abanico-p-laptop-agi-8868-1792669/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -723,7 +724,7 @@
       "barcode": "8887549497018",
       "marca": "KDK",
       "url": "https://www.sirena.do/kdk-abanico-pedestal-p40u-1349202/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -734,7 +735,7 @@
       "barcode": "4710739920215",
       "marca": "UNIVERSAL",
       "url": "https://www.sirena.do/universal-abanico-pedestal-18p-us-1800-1118802/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -745,7 +746,7 @@
       "barcode": "4710739920253",
       "marca": "UNIVERSAL",
       "url": "https://www.sirena.do/universal-abanico-pared-16p-hw-16-1291082/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -756,18 +757,7 @@
       "barcode": "2100002137754",
       "marca": "WELL",
       "url": "https://www.sirena.do/well-licuadora-wt-999-1584287/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Licuadora Nikkei 265066",
-      "precio": 2295,
-      "precioOferta": 1895,
-      "barcode": "2100002137730",
-      "marca": "NIKKEI",
-      "url": "https://www.sirena.do/nikkei-licuadora-265066-1584285/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -778,7 +768,18 @@
       "barcode": "53891140478",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-licuadora-1v-blstbpst-1952358/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Licuadora Nikkei 265066",
+      "precio": 2295,
+      "precioOferta": 1895,
+      "barcode": "2100002137730",
+      "marca": "NIKKEI",
+      "url": "https://www.sirena.do/nikkei-licuadora-265066-1584285/p",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -788,7 +789,7 @@
       "barcode": "9789700500171",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-vaso-licuadora-plastico-1020279/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -798,7 +799,7 @@
       "barcode": "9780345412416",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-cuchilla-rep-licuadora-1439269/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -809,7 +810,7 @@
       "barcode": "8404640455954",
       "marca": "TCL",
       "url": "https://www.sirena.do/tcl-85p-qd-miniled-85c6k-2143378/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -820,7 +821,7 @@
       "barcode": "2100003418234",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-40p-qled-gtv-40d3100-2168414/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -831,7 +832,7 @@
       "barcode": "2100003323316",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-gtv-55p-55d3200-2132055/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -842,7 +843,7 @@
       "barcode": "7576388314907",
       "marca": "TCL",
       "url": "https://www.sirena.do/tcl-led-32p-android-32s5400af-2058400/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -853,7 +854,7 @@
       "barcode": "2100003323279",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-gtv-43p-43d3200-2132049/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -863,7 +864,7 @@
       "barcode": "774353362589",
       "marca": "WHIRLPOOL",
       "url": "https://www.sirena.do/whirlpool-nevera-16p-wrw45aktww-2058439/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -874,7 +875,7 @@
       "barcode": "18595093109",
       "marca": "GUATEPLAST",
       "url": "https://www.sirena.do/guateplast-nevera-50l-azl-ar016911-aum0-2180792/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -884,7 +885,7 @@
       "barcode": "7468176220609",
       "marca": "SIN MARCA",
       "url": "https://www.sirena.do/set-manubrio-p-nevera-2-pcs-1156063/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -895,7 +896,7 @@
       "barcode": "7909569447420",
       "marca": "FRIGIDAIRE",
       "url": "https://www.sirena.do/frigidaire-nevera-15p-frqu40e3hws-2058416/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -906,7 +907,7 @@
       "barcode": "18595034331",
       "marca": "GUATEPLAST",
       "url": "https://www.sirena.do/guateplast-nevera-37l-azl-ar015350-apo0-2180798/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -916,7 +917,7 @@
       "barcode": "7460216596248",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-k-1957533/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -926,7 +927,7 @@
       "barcode": "7460216596217",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-t-1957530/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -936,7 +937,7 @@
       "barcode": "7460216596231",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-q-1957532/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -946,7 +947,7 @@
       "barcode": "7468287641577",
       "marca": "CFR",
       "url": "https://www.sirena.do/cfr-colchon-p-cuna-xltela-27x55x5-577-1929695/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -956,7 +957,7 @@
       "barcode": "7468287647012",
       "marca": "CREACIONES FRANCISCA",
       "url": "https://www.sirena.do/cfr-colchon-p-corral-algodon-27x37x3-012-1667312/p",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -965,7 +966,7 @@
       "precio": 339.95,
       "barcode": "2140283",
       "url": "https://jumbo.com.do/arroz-selecto-lider-10-lb-2140283.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -974,7 +975,7 @@
       "precio": 379.95,
       "barcode": "2028312",
       "url": "https://jumbo.com.do/arroz-premium-nacional-10-lb-2028312.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -983,7 +984,7 @@
       "precio": 169.95,
       "barcode": "2140284",
       "url": "https://jumbo.com.do/arroz-selecto-lider-5-lb-2140284.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -992,7 +993,7 @@
       "precio": 74.95,
       "barcode": "2140285",
       "url": "https://jumbo.com.do/arroz-selecto-lider-2-lb-2140285.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1001,7 +1002,7 @@
       "precio": 474.95,
       "barcode": "2182214",
       "url": "https://jumbo.com.do/arroz-premium-campos-10-lb-2182214.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1010,7 +1011,7 @@
       "precio": 1184.95,
       "barcode": "2165311",
       "url": "https://jumbo.com.do/formula-de-crecimiento-alacta-plus-800-gr-2165311.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1019,7 +1020,7 @@
       "precio": 1918.95,
       "barcode": "2223284",
       "url": "https://jumbo.com.do/formula-en-polvo-avanzada-alacta-kids-1500-gr-2223284.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1028,7 +1029,7 @@
       "precio": 59,
       "barcode": "2189937",
       "url": "https://jumbo.com.do/leche-entera-lider-1-lt-2189937.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1037,7 +1038,7 @@
       "precio": 55,
       "barcode": "2190431",
       "url": "https://jumbo.com.do/leche-semidescremada-lider-1-lt-2190431.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1046,7 +1047,7 @@
       "precio": 52,
       "barcode": "2190432",
       "url": "https://jumbo.com.do/leche-descremada-lider-1-lt-2190432.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1055,7 +1056,7 @@
       "precio": 203.95,
       "barcode": "2201569",
       "url": "https://jumbo.com.do/huevos-blancos-grandes-lider-30-und-paq-2201569.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1064,7 +1065,7 @@
       "precio": 279.95,
       "barcode": "2201722",
       "url": "https://jumbo.com.do/huevos-blancos-extra-grandes-del-campo-30-und-paq-2201722.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1073,7 +1074,7 @@
       "precio": 299.95,
       "barcode": "2201570",
       "url": "https://jumbo.com.do/huevos-marrones-del-campo-30-und-paq-2201570.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1082,7 +1083,7 @@
       "precio": 114.95,
       "barcode": "2214009",
       "url": "https://jumbo.com.do/huevos-organicos-terra-verde-6-und-paq-2214009.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1091,7 +1092,7 @@
       "precio": 77.95,
       "barcode": "2201656",
       "url": "https://jumbo.com.do/huevos-blancos-omega-3-dha-del-campo-6-und-paq-2201656.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1100,7 +1101,7 @@
       "precio": 288.95,
       "barcode": "2134991",
       "url": "https://jumbo.com.do/aceite-de-oliva-extra-virgen-lider-500-ml-2134991.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1109,7 +1110,7 @@
       "precio": 549.95,
       "barcode": "2131851",
       "url": "https://jumbo.com.do/aceite-de-oliva-extra-virgen-lider-1-lt-2131851.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1119,7 +1120,7 @@
       "precioOferta": 274.95,
       "barcode": "2051990",
       "url": "https://jumbo.com.do/aceite-de-canola-crisol-mas-64-onz-2051990.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1128,7 +1129,7 @@
       "precio": 91.95,
       "barcode": "2005573",
       "url": "https://jumbo.com.do/aceite-de-soya-crisol-16-onz-2005573.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1137,7 +1138,7 @@
       "precio": 413.95,
       "barcode": "2131756",
       "url": "https://jumbo.com.do/aceite-de-oliva-extra-virgen-lider-750-ml-2131756.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1146,7 +1147,7 @@
       "precio": 84,
       "barcode": "2032443",
       "url": "https://jumbo.com.do/pollo-entero-fresco-empacado-lb-peso-aprox-5-libras-2032443.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1155,7 +1156,7 @@
       "precio": 174.95,
       "barcode": "2800570",
       "url": "https://jumbo.com.do/pechuga-de-pollo-deshuesada-fresca-lb-peso-aprox-2-5-libras-2800570.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1164,7 +1165,7 @@
       "precio": 174.95,
       "barcode": "2028274",
       "url": "https://jumbo.com.do/pechuga-deshuesada-de-pollo-empacada-lb-peso-aprox-3-libras-2028274.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1173,7 +1174,7 @@
       "precio": 164.95,
       "barcode": "2079195",
       "url": "https://jumbo.com.do/pechuga-de-pollo-light-lb-peso-aprox-2-5-libras-2079195.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1182,7 +1183,7 @@
       "precio": 76.95,
       "barcode": "2800568",
       "url": "https://jumbo.com.do/muslo-de-pollo-fresco-lb-peso-aprox-2-5-libras-2800568.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1191,7 +1192,7 @@
       "precio": 55,
       "barcode": "2008637",
       "url": "https://jumbo.com.do/pan-de-agua-10-und-paq-2008637.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1200,7 +1201,7 @@
       "precio": 69,
       "barcode": "2096797",
       "url": "https://jumbo.com.do/pan-sobao-la-panera-10-und-paq-2096797.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1209,7 +1210,7 @@
       "precio": 134.95,
       "barcode": "2058133",
       "url": "https://jumbo.com.do/pan-de-sandwich-viga-mediana-nacional-2058133.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1218,7 +1219,7 @@
       "precio": 119.95,
       "barcode": "2095152",
       "url": "https://jumbo.com.do/pan-de-hamburguesas-gourmet-nacional-8-1-2095152.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1227,7 +1228,7 @@
       "precio": 119.95,
       "barcode": "2005477",
       "url": "https://jumbo.com.do/pan-viga-club-personal-lumijor-2005477.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1236,7 +1237,7 @@
       "precio": 78,
       "barcode": "2140282",
       "url": "https://jumbo.com.do/azucar-blanca-refina-lider-2-lb-2140282.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1245,7 +1246,7 @@
       "precio": 144.95,
       "barcode": "2164811",
       "url": "https://jumbo.com.do/algodon-de-azucar-fun-sweets-2-onz-2164811.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1254,7 +1255,7 @@
       "precio": 159.95,
       "barcode": "2196695",
       "url": "https://jumbo.com.do/galletas-ronditas-sin-azucar-gullon-2196695.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1263,7 +1264,7 @@
       "precio": 24.95,
       "barcode": "2224493",
       "url": "https://jumbo.com.do/sprite-sin-azucar-400-ml-2224493.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1272,7 +1273,7 @@
       "precio": 144.95,
       "barcode": "2196650",
       "url": "https://jumbo.com.do/galleta-barquillo-chocolate-sin-azucar-gullon-210gr-2196650.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1282,7 +1283,7 @@
       "precioOferta": 209.95,
       "barcode": "2006580",
       "url": "https://jumbo.com.do/cafe-molido-santo-domingo-0-5-lb-2006580.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1291,7 +1292,7 @@
       "precio": 174.95,
       "barcode": "2050061",
       "url": "https://jumbo.com.do/cafe-molido-lider-200-gr-2050061.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1300,7 +1301,7 @@
       "precio": 329.95,
       "barcode": "2043951",
       "url": "https://jumbo.com.do/cafe-molido-lider-400-gr-2043951.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1309,7 +1310,7 @@
       "precio": 194.95,
       "barcode": "2202005",
       "url": "https://jumbo.com.do/cafe-molido-monte-alto-227-gr-2202005.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1318,7 +1319,7 @@
       "precio": 219.95,
       "barcode": "2098001",
       "url": "https://jumbo.com.do/cafe-molido-monte-real-200-gr-2098001.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1327,7 +1328,7 @@
       "precio": 184.95,
       "barcode": "2087774",
       "url": "https://jumbo.com.do/habichuelas-refritas-food-club-16-onz-2087774.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1336,7 +1337,7 @@
       "precio": 67.95,
       "barcode": "2010524",
       "url": "https://jumbo.com.do/habichuelas-negras-victorina-15-onz-2010524.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1345,7 +1346,7 @@
       "precio": 59.95,
       "barcode": "2108426",
       "url": "https://jumbo.com.do/habichuelas-negras-giselle-400-gr-2108426.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1354,7 +1355,7 @@
       "precio": 164.95,
       "barcode": "2051634",
       "url": "https://jumbo.com.do/habichuelas-yacomelo-giselle-800-gr-2051634.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1363,7 +1364,7 @@
       "precio": 128.95,
       "barcode": "2051637",
       "url": "https://jumbo.com.do/habichuelas-negras-giselle-800-gr-2051637.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1372,7 +1373,7 @@
       "precio": 179.95,
       "barcode": "2129951",
       "url": "https://jumbo.com.do/salsa-pasta-marinara-food-club-24-onz-2129951.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1381,7 +1382,7 @@
       "precio": 159.95,
       "barcode": "2232906",
       "url": "https://jumbo.com.do/salsa-pasta-pesto-lider-190-gr-2232906.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1391,7 +1392,7 @@
       "precioOferta": 279.95,
       "barcode": "2010090",
       "url": "https://jumbo.com.do/salsa-pasta-tradicional-prego-24-onz-2010090.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1401,7 +1402,7 @@
       "precioOferta": 459.95,
       "barcode": "2187672",
       "url": "https://jumbo.com.do/salsa-para-pasta-alfredo-prego-22-onz-2187672.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1410,7 +1411,7 @@
       "precio": 198.95,
       "barcode": "2048108",
       "url": "https://jumbo.com.do/salsa-pasta-3-quesos-prego-14-onz-2048108.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1419,7 +1420,7 @@
       "precio": 59.95,
       "barcode": "2021004",
       "url": "https://jumbo.com.do/detergente-en-polvo-lider-400-gr-2021004.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1428,7 +1429,7 @@
       "precio": 429.95,
       "barcode": "2227754",
       "url": "https://jumbo.com.do/detergente-liquido-color-ariel-800-ml-2227754.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1438,7 +1439,7 @@
       "precioOferta": 194.95,
       "barcode": "2239362",
       "url": "https://jumbo.com.do/detergente-en-polvo-sport-900-g-brillante-2239362.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1447,7 +1448,7 @@
       "precio": 219.95,
       "barcode": "2232883",
       "url": "https://jumbo.com.do/detergente-liquido-lider-con-suavizante-100oz-2232883.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1457,7 +1458,7 @@
       "precioOferta": 184.95,
       "barcode": "2209454",
       "url": "https://jumbo.com.do/detergente-en-polvo-antibacterial-brillante-900-gr-2209454.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1466,7 +1467,7 @@
       "precio": 299.95,
       "barcode": "2122435",
       "url": "https://jumbo.com.do/papel-higienico-grande-casa-lider-12-und-paq-2122435.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1475,7 +1476,7 @@
       "precio": 369.95,
       "barcode": "2123972",
       "url": "https://jumbo.com.do/papel-higienico-scott-2-en-1-doble-hoja-12-rollos-2123972.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1484,7 +1485,7 @@
       "precio": 214.95,
       "barcode": "2219680",
       "url": "https://jumbo.com.do/papel-higienico-premium-casa-lider-6-und-paq-2219680.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1493,7 +1494,7 @@
       "precio": 104.95,
       "barcode": "2122434",
       "url": "https://jumbo.com.do/papel-higienico-grande-casa-lider-4-und-paq-2122434.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1502,7 +1503,7 @@
       "precio": 217.95,
       "barcode": "2156799",
       "url": "https://jumbo.com.do/papel-higienico-sencillo-casa-lider-12-und-paq-2156799.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1511,7 +1512,7 @@
       "precio": 193.95,
       "barcode": "2130897",
       "url": "https://jumbo.com.do/jabon-de-avena-protex-3-und-paq-2130897.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1520,7 +1521,7 @@
       "precio": 89.95,
       "barcode": "2120194",
       "url": "https://jumbo.com.do/jabon-blanco-dove-3-15-onz-2120194.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1529,7 +1530,7 @@
       "precio": 193.95,
       "barcode": "2134322",
       "url": "https://jumbo.com.do/jabon-limpieza-profunda-protex-3-und-paq-2134322.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1538,7 +1539,7 @@
       "precio": 99,
       "barcode": "2197243",
       "url": "https://jumbo.com.do/jabon-en-barra-antibacterial-con-avena-y-miel-lider-3-und-paq-2197243.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1547,7 +1548,7 @@
       "precio": 268.95,
       "barcode": "2215220",
       "url": "https://jumbo.com.do/jabon-en-barra-blanco-dove-3-und-paq-90-gr-2215220.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1556,7 +1557,7 @@
       "precio": 174.95,
       "barcode": "2010059",
       "url": "https://jumbo.com.do/sopa-de-tomate-campbell-s-10-75-onz-2010059.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1565,7 +1566,7 @@
       "precio": 899.95,
       "barcode": "2168883",
       "url": "https://jumbo.com.do/camaron-precocido-16-20-congelado-cape-covelle-1-lb-2168883.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1574,7 +1575,7 @@
       "precio": 224.95,
       "barcode": "2103287",
       "url": "https://jumbo.com.do/caldo-liquido-de-res-campbells-10-5-onz-2103287.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1583,7 +1584,7 @@
       "precio": 179.95,
       "barcode": "2017775",
       "url": "https://jumbo.com.do/caldo-de-cebolla-liquido-campbells-10-5-onz-2017775.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1592,7 +1593,7 @@
       "precio": 145.95,
       "barcode": "2103288",
       "url": "https://jumbo.com.do/sopa-de-vegetales-con-caldo-campbell-s-10-5-onz-2103288.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1601,7 +1602,7 @@
       "precio": 369.95,
       "barcode": "2089132",
       "url": "https://jumbo.com.do/polvo-en-spray-para-pies-y-tenis-top-care-4-onz-2089132.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1611,7 +1612,7 @@
       "precioOferta": 54.95,
       "barcode": "2004638",
       "url": "https://jumbo.com.do/tenedores-plasticos-termopac-25-und-paq-2004638.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1620,7 +1621,7 @@
       "precio": 58.95,
       "barcode": "2004648",
       "url": "https://jumbo.com.do/tenedores-plasticos-termo-envases-25-und-paq-2004648.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1630,7 +1631,7 @@
       "precioOferta": 3609.95,
       "barcode": "2223426",
       "url": "https://jumbo.com.do/tequila-reserva-cristalino-1800-tequila-70-cl-2223426.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1639,7 +1640,7 @@
       "precio": 259.95,
       "barcode": "2214266",
       "url": "https://jumbo.com.do/sal-epsom-con-eucalipto-dr-teal-s-1-lb-2214266.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1648,7 +1649,7 @@
       "precio": 184.95,
       "barcode": "2021184",
       "url": "https://jumbo.com.do/absorbente-de-humedad-west-hippo-500-ml-2021184.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1657,7 +1658,7 @@
       "precio": 538.95,
       "barcode": "2208893",
       "url": "https://jumbo.com.do/absorbente-de-humedad-fragancia-lavanda-vainilla-damprid-15-4-onz-2208893.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1666,7 +1667,7 @@
       "precio": 166.95,
       "barcode": "2011211",
       "url": "https://jumbo.com.do/desengrasante-liquido-a-b-32-onz-2011211.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1675,7 +1676,7 @@
       "precio": 243.95,
       "barcode": "2007104",
       "url": "https://jumbo.com.do/desengrasante-liquido-a-b-0-5-gl-2007104.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1684,7 +1685,7 @@
       "precio": 24.95,
       "barcode": "2220950",
       "url": "https://jumbo.com.do/esponja-salva-unas-abrasiva-esfrebom-2220950.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1693,7 +1694,7 @@
       "precio": 1094.95,
       "barcode": "2001864",
       "url": "https://jumbo.com.do/licor-de-coco-licoco-70-cl-2001864.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1702,7 +1703,7 @@
       "precio": 1399.95,
       "barcode": "2047448",
       "url": "https://jumbo.com.do/licor-limoncello-bottega-70-cl-2047448.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1720,7 +1721,7 @@
       "precio": 129.95,
       "barcode": "2024834",
       "url": "https://jumbo.com.do/limon-amarillo-lb-aprox-5-7-unidades-por-libra-2024834.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1729,7 +1730,7 @@
       "precio": 544.95,
       "barcode": "2216895",
       "url": "https://jumbo.com.do/exfoliante-con-vitamina-c-dr-teal-s-16-onz-2216895.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1738,7 +1739,7 @@
       "precio": 494.95,
       "barcode": "2216888",
       "url": "https://jumbo.com.do/gel-de-bano-con-melatonina-dr-teal-s-24-onz-2216888.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1747,7 +1748,7 @@
       "precio": 119.95,
       "barcode": "2127333",
       "url": "https://jumbo.com.do/baking-soda-para-nevera-arm-hammer-1-lb-2127333.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1756,7 +1757,7 @@
       "precio": 428.95,
       "barcode": "2020893",
       "url": "https://jumbo.com.do/limpiador-liquido-y-antibacterial-para-cocina-lysol-22-onz-2020893.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1765,7 +1766,7 @@
       "precio": 278.95,
       "barcode": "2064326",
       "url": "https://jumbo.com.do/nestle-nestum-cereal-infantil-arroz-lata-270-gr-2064326.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1775,7 +1776,7 @@
       "precioOferta": 194.95,
       "barcode": "2096149",
       "url": "https://jumbo.com.do/cereal-nesquik-nestle-230-gr-2096149.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1784,7 +1785,7 @@
       "precio": 1839.95,
       "barcode": "2216417",
       "url": "https://jumbo.com.do/formula-infantil-premium-enfamil-neuropro-800-gr-2216417.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1793,7 +1794,7 @@
       "precio": 224.95,
       "barcode": "2235695",
       "url": "https://jumbo.com.do/crema-dental-colgate-luminous-white-color-correct-66-ml-2235695.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1802,7 +1803,7 @@
       "precio": 319.95,
       "barcode": "2204488",
       "url": "https://jumbo.com.do/enjuague-bucal-colgate-plax-ice-250-ml-con-pasta-dental-colgate-triple-accion-50-ml-2204488.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1811,7 +1812,7 @@
       "precio": 77,
       "barcode": "2800123",
       "url": "https://jumbo.com.do/coliflor-constanza-lb-peso-aprox-2-libra-2800123.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1820,7 +1821,7 @@
       "precio": 44.95,
       "barcode": "2021741",
       "url": "https://jumbo.com.do/refresco-coca-cola-clasica-20-onz-2021741.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
@@ -1829,7 +1830,7 @@
       "precio": 34.95,
       "barcode": "2225486",
       "url": "https://jumbo.com.do/refresco-coca-cola-sin-azucar-400-ml-2225486.html",
-      "fecha": "2026-12-20T03:30:21.535Z",
+      "fecha": "2026-12-20T16:45:24.384Z",
       "fuente": "web"
     },
     {
