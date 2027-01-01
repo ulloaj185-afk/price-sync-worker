@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:28:42.710Z",
+  "updatedAt": "2027-01-01T05:13:09.974Z",
   "total": 95,
   "sources": {
     "web": 94,
@@ -13,7 +13,7 @@
       "barcode": "7509552991833",
       "marca": "VOGUE",
       "url": "https://www.sirena.do/vogue-polvo-de-arroz-almendra-new-2190517/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -23,7 +23,7 @@
       "barcode": "2100003063755",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-arroz-selecto-5lb-2010029/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -33,7 +33,7 @@
       "barcode": "41331051064",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-harina-de-arroz-24oz-2077324/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -43,7 +43,7 @@
       "barcode": "7466555500137",
       "marca": "CAMPOS",
       "url": "https://www.sirena.do/campos-arroz-premium-10-lb-1676074/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -53,7 +53,7 @@
       "barcode": "41331026123",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-arroz-integral-2-lb-1697573/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -63,7 +63,7 @@
       "barcode": "7463271700261",
       "marca": "JOMISARDYS",
       "url": "https://www.sirena.do/jomisardy-dulce-raspadura-leche-1322131/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -73,7 +73,7 @@
       "barcode": "2100000660766",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-leche-1025639/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -83,7 +83,7 @@
       "barcode": "7599345000248",
       "marca": "CUTEBABIES",
       "url": "https://www.sirena.do/cutesbabies-extractor-leche-elec-1un-2000472/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -93,7 +93,7 @@
       "barcode": "10261",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-de-leche-1016564/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -103,7 +103,7 @@
       "barcode": "2100002940064",
       "marca": "ZJ",
       "url": "https://www.sirena.do/zj-espumador-de-leche-f-020-1936547/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -113,17 +113,7 @@
       "barcode": "11000003809",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-huevos-grandes-30-1-a-1955531/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Lonjeador De Huevos Wf Hf-458020E",
-      "precio": 95,
-      "barcode": "2100002689512",
-      "marca": "WF",
-      "url": "https://www.sirena.do/wf-lonjeador-de-huevos-hf-458020e-1781742/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -133,7 +123,17 @@
       "barcode": "7468707680292",
       "marca": "ENDY",
       "url": "https://www.sirena.do/endy-huevos-marron-30-1-1026146/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Lonjeador De Huevos Wf Hf-458020E",
+      "precio": 95,
+      "barcode": "2100002689512",
+      "marca": "WF",
+      "url": "https://www.sirena.do/wf-lonjeador-de-huevos-hf-458020e-1781742/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -143,7 +143,7 @@
       "barcode": "8944513654607",
       "marca": "FREE FARM",
       "url": "https://www.sirena.do/free-farm-huevos-de-pastoreo-12-1-2105141/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -153,7 +153,7 @@
       "barcode": "7462104206109",
       "marca": "DON PAPITO",
       "url": "https://www.sirena.do/don-papito-huevo-6-1-1390532/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -163,7 +163,7 @@
       "barcode": "4897110030548",
       "marca": "KARSEELL",
       "url": "https://www.sirena.do/karseell-essence-oil-50ml-2093000/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -173,7 +173,7 @@
       "barcode": "7461755108268",
       "marca": "CAPILO",
       "url": "https://www.sirena.do/capilo-aceite-de-lavanda-4oz-1976380/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -183,7 +183,7 @@
       "barcode": "64144030217",
       "marca": "PAM",
       "url": "https://www.sirena.do/pam-aceite-original-spray-6-oz-1006531/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -193,7 +193,7 @@
       "barcode": "27000690611",
       "marca": "WESSON",
       "url": "https://www.sirena.do/wesson-canola-oil-1-gl-1002447/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -203,7 +203,7 @@
       "barcode": "7461011100920",
       "marca": "LUBRISTAR",
       "url": "https://www.sirena.do/lubristar-aceite-penetrante-450ml-1573739/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -213,7 +213,7 @@
       "barcode": "4008",
       "marca": "DON POLLO",
       "url": "https://www.sirena.do/don-pollo-fajas-de-pechu-de-pollo-lb-2155576/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -223,7 +223,7 @@
       "barcode": "6010",
       "marca": "AGROFEM",
       "url": "https://www.sirena.do/muslo-deshuesado-fresco-emp-lb-1987450/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -233,7 +233,7 @@
       "barcode": "9189",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-sandwich-ens-de-pollo-1016388/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -243,7 +243,7 @@
       "barcode": "11831",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-bagel-ens-de-pollo-1704213/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -253,7 +253,7 @@
       "barcode": "11634",
       "marca": "A/P",
       "url": "https://www.sirena.do/a-p-pollo-rostizado-un-1653984/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -263,17 +263,7 @@
       "barcode": "72250049191",
       "marca": "NATURES OWN",
       "url": "https://www.sirena.do/natures-own-pan-mantequilla-20-oz-1462871/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Pan Buffet Bolin",
-      "precio": 113,
-      "barcode": "7465073110149",
-      "marca": "BOLIN",
-      "url": "https://www.sirena.do/bolin-pan-bufette-24-1-1024248/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -283,7 +273,7 @@
       "barcode": "2100002407031",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-molde-de-mantequilla-1664105/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -293,7 +283,7 @@
       "barcode": "10327",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-monaguillo-1648206/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -303,7 +293,17 @@
       "barcode": "10033",
       "marca": "BUENHORNO",
       "url": "https://www.sirena.do/buenhorno-pan-hogaza-campesino-1171227/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Pan Trenzado Buenhorno",
+      "precio": 79,
+      "barcode": "157",
+      "marca": "BUENHORNO",
+      "url": "https://www.sirena.do/buenhorno-pan-trenzado-1016336/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -313,7 +313,7 @@
       "barcode": "7465475837439",
       "marca": "EQUAL",
       "url": "https://www.sirena.do/equal-azucar-115-sobres-1016616/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -323,7 +323,7 @@
       "barcode": "2100003039798",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-azucar-crema-2-lb-1993483/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -333,7 +333,7 @@
       "barcode": "2100003172754",
       "marca": "ZERCA",
       "url": "https://www.sirena.do/zerca-cereal-sin-azucar-1kg-2069132/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -343,7 +343,7 @@
       "barcode": "7463504213568",
       "marca": "LEVAPAN",
       "url": "https://www.sirena.do/levapan-azucar-pulverizada-16-oz-1023774/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -353,7 +353,7 @@
       "barcode": "2100003039811",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-azucar-crema-5-lb-1993515/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -364,7 +364,7 @@
       "barcode": "7465722431267",
       "marca": "MONTE REAL",
       "url": "https://www.sirena.do/monte-real-cafe-200-gr-1399262/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -375,7 +375,7 @@
       "barcode": "7462238197458",
       "marca": "EL CIBAO",
       "url": "https://www.sirena.do/el-cibao-cafe-molido-400-g-2090680/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -385,7 +385,7 @@
       "barcode": "7465603147485",
       "marca": "KORA",
       "url": "https://www.sirena.do/kora-cafe-molido-16-oz-2010976/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -395,7 +395,7 @@
       "barcode": "748325002070",
       "marca": "SANTO DOMINGO",
       "url": "https://www.sirena.do/santo-domingo-cafe-caraco-molid-1-lib-1724650/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -405,7 +405,7 @@
       "barcode": "651519539064",
       "marca": "VOORPRET",
       "url": "https://www.sirena.do/voorpret-coffee-do-safari-8oz-2136939/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -416,7 +416,7 @@
       "barcode": "413311246690",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-habichuelas-negras-15-5-oz-1004490/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -426,7 +426,7 @@
       "barcode": "41331124164",
       "marca": "GOYA",
       "url": "https://www.sirena.do/goya-habichuelas-romanas-15-5-oz-1040955/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -436,7 +436,7 @@
       "barcode": "7465735600162",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-roja-larga-800gr-1024630/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -446,7 +446,7 @@
       "barcode": "7465735600377",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-roja-larga-400-g-1481835/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -456,7 +456,7 @@
       "barcode": "7465735600391",
       "marca": "GISELLE",
       "url": "https://www.sirena.do/giselle-habichuela-negra-400-g-1481839/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -466,7 +466,7 @@
       "barcode": "7468339190633",
       "marca": "PRINCESA",
       "url": "https://www.sirena.do/princesa-tirabuzon-350gr-1892564/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -476,7 +476,7 @@
       "barcode": "7464088411104",
       "marca": "RODRIGUEZ",
       "url": "https://www.sirena.do/rodriguez-dulce-mani-pasta-1023924/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -486,7 +486,7 @@
       "barcode": "7464088411098",
       "marca": "RODRIGUEZ",
       "url": "https://www.sirena.do/rodriguez-dulce-ajonjoli-pasta-1023923/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -496,17 +496,28 @@
       "barcode": "7072010000120",
       "marca": "VICTORINA",
       "url": "https://www.sirena.do/victorina-pasta-tomate-900-gr-1018923/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
       "tienda": "La Sirena",
-      "producto": "Pasta Tomate Linda 455 G",
-      "precio": 115,
-      "barcode": "7516851000036",
-      "marca": "LINDA",
-      "url": "https://www.sirena.do/linda-pasta-tomate-455-g-1027602/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "producto": "Pasta Linguini Milano 400 G.",
+      "precio": 43,
+      "precioOferta": 38,
+      "barcode": "7467581601232",
+      "marca": "MILANO",
+      "url": "https://www.sirena.do/milano-linguini-400-g-1665497/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Detergente Liquido Bebe Mas 1.83L",
+      "precio": 520,
+      "barcode": "7501199416137",
+      "marca": "MAS",
+      "url": "https://www.sirena.do/mas-detergente-liq-bebe-1-83l-2039730/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -517,7 +528,7 @@
       "barcode": "7462381339637",
       "marca": "BRILLANTE",
       "url": "https://www.sirena.do/brillante-detergente-1000-gr-1188225/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -528,7 +539,7 @@
       "barcode": "7462381349117",
       "marca": "BRILLANTE",
       "url": "https://www.sirena.do/brillante-detergente-2000-grs-1389074/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -539,17 +550,7 @@
       "barcode": "7401001696231",
       "marca": "OMO",
       "url": "https://www.sirena.do/omo-detergente-multiactivo-900gr-1067761/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Detergente Liquido Bebe Mas 1.83L",
-      "precio": 520,
-      "barcode": "7501199416137",
-      "marca": "MAS",
-      "url": "https://www.sirena.do/mas-detergente-liq-bebe-1-83l-2039730/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -559,7 +560,7 @@
       "barcode": "7501199413242",
       "marca": "MAS",
       "url": "https://www.sirena.do/mas-detergente-liq-color-4-65l-2039733/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -569,7 +570,7 @@
       "barcode": "2100003433022",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-de-bano-doble-rollo-2172463/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -579,7 +580,7 @@
       "barcode": "2100002978456",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-higienico-12-un-1955570/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -589,7 +590,7 @@
       "barcode": "2100002978463",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-higienico-24-un-1955571/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -599,7 +600,7 @@
       "barcode": "7462381337923",
       "marca": "DOMINO",
       "url": "https://www.sirena.do/domino-papel-higienico-grande-10-2r-2138622/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -609,17 +610,7 @@
       "barcode": "2100002978470",
       "marca": "WALA",
       "url": "https://www.sirena.do/wala-papel-higienico-4-1-1955572/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Jabon De Leira Pepino",
-      "precio": 41,
-      "barcode": "2100000593095",
-      "marca": "LEIRA",
-      "url": "https://www.sirena.do/leira-jabon-de-pepino-1025640/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -629,7 +620,17 @@
       "barcode": "7468015670084",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-arcilla-1127608/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Jabon De Leira Pepino",
+      "precio": 41,
+      "barcode": "2100000593095",
+      "marca": "LEIRA",
+      "url": "https://www.sirena.do/leira-jabon-de-pepino-1025640/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -639,7 +640,7 @@
       "barcode": "7468015670114",
       "marca": "LEIRA",
       "url": "https://www.sirena.do/leira-jabon-de-castilla-1025643/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -650,7 +651,7 @@
       "barcode": "7891150044616",
       "marca": "DOVE",
       "url": "https://www.sirena.do/dove-jabon-blanco-6pack-1986590/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -660,7 +661,7 @@
       "barcode": "2100003396174",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-c-v-ph-s2602-s-bco-2161021/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -670,7 +671,7 @@
       "barcode": "2100003396198",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-c-v-ph-s2602-m-bco-2161023/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -680,7 +681,7 @@
       "barcode": "2100003395894",
       "marca": "SIMPLES",
       "url": "https://www.sirena.do/simples-cmsta-int-mc-ph-s2601-s-bco-2160913/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -690,7 +691,7 @@
       "barcode": "2100002454028",
       "marca": "SIN MARCA",
       "url": "https://www.sirena.do/set-tenis-aj1060rk-1680576/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -701,7 +702,7 @@
       "barcode": "2100002232596",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-abanico-pedestal-us-16034-1600382/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -711,7 +712,7 @@
       "barcode": "4713621935847",
       "marca": "AGILER",
       "url": "https://www.sirena.do/agiler-abanico-p-laptop-agi-8868-1792669/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -722,7 +723,7 @@
       "barcode": "8887549497018",
       "marca": "KDK",
       "url": "https://www.sirena.do/kdk-abanico-pedestal-p40u-1349202/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -733,7 +734,7 @@
       "barcode": "2100002050701",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-abanic-pared-uw-2046-2049-1557410/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -744,7 +745,7 @@
       "barcode": "4710739920253",
       "marca": "UNIVERSAL",
       "url": "https://www.sirena.do/universal-abanico-pared-16p-hw-16-1291082/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -755,7 +756,7 @@
       "barcode": "2100002137754",
       "marca": "WELL",
       "url": "https://www.sirena.do/well-licuadora-wt-999-1584287/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -766,7 +767,7 @@
       "barcode": "53891140478",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-licuadora-1v-blstbpst-1952358/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -777,7 +778,7 @@
       "barcode": "2100002137730",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-licuadora-265066-1584285/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -787,7 +788,7 @@
       "barcode": "9780345412416",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-cuchilla-rep-licuadora-1439269/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -797,7 +798,7 @@
       "barcode": "9789700500171",
       "marca": "OSTER",
       "url": "https://www.sirena.do/oster-vaso-licuadora-plastico-1020279/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -808,7 +809,7 @@
       "barcode": "8404640455954",
       "marca": "TCL",
       "url": "https://www.sirena.do/tcl-85p-qd-miniled-85c6k-2143378/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -819,7 +820,7 @@
       "barcode": "2100003418234",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-40p-qled-gtv-40d3100-2168414/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -830,7 +831,7 @@
       "barcode": "2100003323316",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-gtv-55p-55d3200-2132055/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -841,7 +842,7 @@
       "barcode": "7576388314907",
       "marca": "TCL",
       "url": "https://www.sirena.do/tcl-led-32p-android-32s5400af-2058400/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -852,7 +853,7 @@
       "barcode": "2100003323330",
       "marca": "NIKKEI",
       "url": "https://www.sirena.do/nikkei-gtv-65p-65d6220-2132061/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -862,7 +863,7 @@
       "barcode": "774353362589",
       "marca": "WHIRLPOOL",
       "url": "https://www.sirena.do/whirlpool-nevera-16p-wrw45aktww-2058439/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -872,7 +873,7 @@
       "barcode": "18595093109",
       "marca": "GUATEPLAST",
       "url": "https://www.sirena.do/guateplast-nevera-50l-azl-ar016911-aum0-2180792/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -882,7 +883,18 @@
       "barcode": "7468176220609",
       "marca": "SIN MARCA",
       "url": "https://www.sirena.do/set-manubrio-p-nevera-2-pcs-1156063/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
+      "fuente": "web"
+    },
+    {
+      "tienda": "La Sirena",
+      "producto": "Nevera Frigidaire 15P Frqu40E3Hws",
+      "precio": 68995,
+      "precioOferta": 61995,
+      "barcode": "7909569447420",
+      "marca": "FRIGIDAIRE",
+      "url": "https://www.sirena.do/frigidaire-nevera-15p-frqu40e3hws-2058416/p",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -892,17 +904,7 @@
       "barcode": "18595034331",
       "marca": "GUATEPLAST",
       "url": "https://www.sirena.do/guateplast-nevera-37l-azl-ar015350-apo0-2180798/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
-      "fuente": "web"
-    },
-    {
-      "tienda": "La Sirena",
-      "producto": "Nevera de Playa Guateplast Roja 4.9 Litros",
-      "precio": 995,
-      "barcode": "18595024479",
-      "marca": "GUATEPLAST",
-      "url": "https://www.sirena.do/guateplast-nevera-9l-rja-ar015330-rpo0-2180801/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -912,7 +914,7 @@
       "barcode": "7460216596217",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-t-1957530/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -922,7 +924,7 @@
       "barcode": "7460216596248",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-k-1957533/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -932,7 +934,7 @@
       "barcode": "7460216596224",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-f-1957531/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -942,7 +944,7 @@
       "barcode": "7460216596231",
       "marca": "CHRISTYS",
       "url": "https://www.sirena.do/christys-protector-colchon-imperm-q-1957532/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
@@ -952,7 +954,7 @@
       "barcode": "7468287641577",
       "marca": "CFR",
       "url": "https://www.sirena.do/cfr-colchon-p-cuna-xltela-27x55x5-577-1929695/p",
-      "fecha": "2026-12-31T19:28:42.710Z",
+      "fecha": "2027-01-01T05:13:09.974Z",
       "fuente": "web"
     },
     {
